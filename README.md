@@ -2,6 +2,8 @@
 
 [Играть и скачать результаты (RU)](https://kostikoneuro.github.io/amazon-ergo-1-0-solo/?lang=ru) · [Play the results (EN)](https://kostikoneuro.github.io/amazon-ergo-1-0-solo/?lang=en)
 
+[Смотреть ролик на YouTube](https://youtu.be/wbX_irRyNTQ) · [Watch the video (in Russian)](https://youtu.be/wbX_irRyNTQ)
+
 Amazon Ergo 1.0 в Claude Code через OpenRouter (провайдер Amazon Bedrock), максимальный уровень размышлений: пять заданий, по одному промпту, без правок. Все модели канала в одной таблице: https://rating.kostya.app
 
 | # | Тест / Test | Время | Токены | По API OpenRouter |
