@@ -13,3 +13,9 @@
  }
  apply(lang,false);document.addEventListener('DOMContentLoaded',()=>{apply(lang,false);for(const b of document.querySelectorAll('[data-set-lang]'))b.addEventListener('click',()=>apply(b.dataset.setLang,true));});
 })();
+
+(() => {
+ const root=document.documentElement;
+ try{if(sessionStorage.getItem('kk-scores')==='1')root.classList.add('scores-on')}catch{}
+ document.addEventListener('click',e=>{if(e.target.closest('[data-reveal]')){root.classList.add('scores-on');try{sessionStorage.setItem('kk-scores','1')}catch{}}});
+})();

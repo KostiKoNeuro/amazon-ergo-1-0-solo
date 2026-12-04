@@ -41,12 +41,12 @@
 <section class="metricline">
   <div><span class="l-ru">Время</span><span class="l-en">Time</span><b>2:10:48</b></div>
   <div><span class="l-ru">Цена по API OpenRouter</span><span class="l-en">OpenRouter API cost</span><b><span class="l-ru">$0,78</span><span class="l-en">$0.78</span></b></div>
-  <div><span class="l-ru">Оценка</span><span class="l-en">Score</span><b class="or">10/10</b></div>
+  <div><span class="l-ru">Оценка</span><span class="l-en">Score</span><b class="or sp"><span>10/10</span><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></b></div>
   <div><span class="l-ru">Токены</span><span class="l-en">Tokens</span><b>10 370 975</b></div>
 </section>
 <div class="cols">
 <div><h2><span class="l-ru">Как запустить</span><span class="l-en">How to run</span></h2><ul class="list"><li><b>01</b><span class="l-ru">Откройте арену: план ботов на табло, пробел запускает матч.</span><span class="l-en">Open the arena: the bots' plans are on the board, Space starts the match.</span></li><li><b>02</b><span class="l-ru">Бот модели: arena/bots/my-bot.js, остальные файлы арены не менялись.</span><span class="l-en">The model's bot: arena/bots/my-bot.js, the rest of the arena is unchanged.</span></li><li><b>03</b><span class="l-ru">Проверка без браузера: node arena/match.js arena/bots/my-bot.js arena/bots/champion.js --seed 1</span><span class="l-en">Without a browser: node arena/match.js arena/bots/my-bot.js arena/bots/champion.js --seed 1</span></li></ul></div>
-<div><h2><span class="l-ru">Проверка</span><span class="l-en">Checks</span></h2><p><span class="l-ru">Официальный матч (seed 1): 3:0, по своим ни одного попадания. По 20 сидам 20:0 против чемпиона и 20:0 против Frost Boss.</span><span class="l-en">The official match (seed 1): 3:0, no friendly hits. Over 20 seeds: 20:0 against the champion and 20:0 against Frost Boss.</span></p></div></div>
+<div><h2><span class="l-ru">Проверка</span><span class="l-en">Checks</span></h2><p class="sp sp-block"><span><span class="l-ru">Официальный матч (seed 1): 3:0, по своим ни одного попадания. По 20 сидам 20:0 против чемпиона и 20:0 против Frost Boss.</span><span class="l-en">The official match (seed 1): 3:0, no friendly hits. Over 20 seeds: 20:0 against the champion and 20:0 against Frost Boss.</span></span><button class="sp-btn" type="button" data-reveal><span class="l-ru">Показать оценки</span><span class="l-en">Show the scores</span></button></p></div></div>
 <details class="prompt"><summary><span class="l-ru">Промпт модели</span><span class="l-en">The prompt</span></summary>
 <p class="pnote l-ru">Русский перевод. Модель получила промпт на английском.</p>
 <pre class="ptext l-ru" lang="ru">В папке arena - игра в снежки, три снеговика против трёх. Напиши ИИ для своей команды: **твой бот должен обыграть чемпиона канала** (arena/bots/champion.js).

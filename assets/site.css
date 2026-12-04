@@ -194,3 +194,14 @@ footer span{color:var(--grey)}
   .tg{grid-template-columns:auto 1fr}.tg .btn{grid-column:1/-1;justify-content:center}
   .lead{font-size:18px}
 }
+
+/* спойлер: оценки скрыты до кнопки «Показать оценки» (Костя 04.12.2026: ссылка на игры идёт в анонс в день выхода) */
+.sp{position:relative}
+.sp-btn{display:none}
+html:not(.scores-on) .sp>:not(.sp-btn){visibility:hidden}
+html:not(.scores-on) .sp-btn{display:flex;position:absolute;inset:0;align-items:center;justify-content:center;margin:0;padding:6px 10px;border:1px dashed var(--ink);border-radius:4px;background:repeating-linear-gradient(135deg,var(--paper) 0 10px,var(--cream) 10px 20px);color:var(--ink);font:800 15px/1.2 var(--sans);cursor:pointer;text-align:center}
+html:not(.scores-on) .sp-btn:hover{background:var(--ink);color:var(--cream)}
+html:not(.scores-on) .sp-btn.sm{font:800 22px/1 var(--display);min-width:44px}
+html:not(.scores-on) .scorecard .sp-btn{border-color:var(--ink);font-size:18px}
+.sp-block{display:block}
+.scorecard .sp-block{display:flex;flex-direction:column;gap:24px;flex:1;justify-content:flex-end}
